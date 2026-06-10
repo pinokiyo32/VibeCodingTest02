@@ -1,0 +1,6 @@
+{
+  "name": "Pancake Tilt Cooking",
+  "description": "WASDキーでフライパンを傾け、滑り落ちるパンケーキをコントロールしながら極上の焼き加減に仕上げる料理アクションミニゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
